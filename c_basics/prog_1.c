@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main(){
+    int age = 20; // creating age variable 
+    
+    
+    printf("My branch is CSE");
+}
